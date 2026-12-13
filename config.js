@@ -1,0 +1,1 @@
+const db=window.supabase.createClient("https://pxotrcguryduxjjaqolq.supabase.co","sb_publishable_V1kVzO44dn51G0KN4NIJhw_2rcJA1Yd",{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false}});
